@@ -3,7 +3,7 @@
   <head>
     <title>shanson</title>
     <description>shanson's subscription list. List created by feedlandDatabase v0.9.3.</description>
-    <dateModified>Tue, 01 Dec 2026 15:47:29 GMT</dateModified>
+    <dateModified>Wed, 02 Dec 2026 13:45:38 GMT</dateModified>
   </head>
   <body>
     <outline type="rss" text="Scott Hanson's Linkblog" xmlUrl="https://linkblog.scotthanson.de/feed/" htmlUrl="https://linkblog.scotthanson.de/" category="all"/>
@@ -55,7 +55,7 @@
     <outline type="rss" text="The Brian Lehrer Show" xmlUrl="http://feeds.wnyc.org/wnyc_bl" htmlUrl="https://wnyc.org/browse/shows/brian-lehrer-show" category="all,blogroll,podcasts"/>
     <outline type="rss" text="Waxy.org" xmlUrl="http://waxy.org/feed/" htmlUrl="https://waxy.org/" category="all,blogroll,tech,bloggers"/>
     <outline type="rss" text="Whatever" xmlUrl="http://whatever.scalzi.com/feed/" htmlUrl="https://whatever.scalzi.com/" category="all,blogroll,bloggers"/>
-    <outline type="rss" text="The GitHub Blog" xmlUrl="https://github.blog/feed/" htmlUrl="https://github.blog/" category="all,blogroll"/>
+    <outline type="rss" text="The GitHub Blog" xmlUrl="https://github.blog/feed/" htmlUrl="https://blog.github.com/" category="all,blogroll"/>
     <outline type="rss" text="ongoing by Tim Bray" xmlUrl="https://www.tbray.org/ongoing/ongoing.atom" htmlUrl="https://www.tbray.org/ongoing/" category="all,blogroll"/>
     <outline type="rss" text="KCPW" xmlUrl="https://kcpw.org/feed" htmlUrl="https://kcpw.org/?post_type=post&amp;p=125715" category="all,blogroll"/>
     <outline type="rss" text="Paolo’s Weblog" xmlUrl="https://val.demar.in/feed/" htmlUrl="https://val.demar.in/" category="all,blogroll,bloggers"/>

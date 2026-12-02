@@ -3,7 +3,7 @@
   <head>
     <title>shanson</title>
     <description>shanson's subscription list. List created by feedlandDatabase v0.10.0.</description>
-    <dateModified>Tue, 01 Dec 2026 15:47:28 GMT</dateModified>
+    <dateModified>Wed, 02 Dec 2026 13:45:37 GMT</dateModified>
   </head>
   <body>
     <outline type="rss" text="PBS News Hour - Nation" xmlUrl="https://www.pbs.org/newshour/feeds/rss/nation" htmlUrl="https://www.pbs.org/newshour/nation" category="all"/>
@@ -73,7 +73,7 @@
     <outline type="rss" text="Open Source with Christopher Lydon" xmlUrl="https://radioopensource.org/feed/" htmlUrl="https://radioopensource.org/" category="all,podcasts,starters"/>
     <outline type="rss" text="NYT &gt; Most Recent Headlines" xmlUrl="http://nytimes.com/timeswire/feeds/" htmlUrl="https://www.nytimes.com/timeswire" category="all,nyt,starters"/>
     <outline type="rss" text="NYT &gt; Most Popular" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/MostEmailed.xml" htmlUrl="https://www.nytimes.com/" category="all,nyt,starters"/>
-    <outline type="rss" text="food-service.de - Märkte und Management" xmlUrl="https://www.food-service.de/maerkteundmanagement/feed/" htmlUrl="https://gvpraxis.food-service.de/" category="all"/>
+    <outline type="rss" text="food-service.de - Märkte und Management" xmlUrl="https://www.food-service.de/maerkteundmanagement/feed/" htmlUrl="https://www.food-service.de/" category="all"/>
     <outline type="rss" text="PBS News Hour - Agents for Change" xmlUrl="https://www.pbs.org/newshour/feeds/rss/agents-for-change" htmlUrl="https://www.pbs.org/newshour/world/agents-for-change" category="all"/>
     <outline type="rss" text="CodePen Radio" xmlUrl="https://blog.codepen.io/feed/podcast/" htmlUrl="https://blog.codepen.io/series/codepen-radio/" category="all,podcasts"/>
     <outline type="rss" text="Remote Synthesis | Blog" xmlUrl="https://remotesynthesis.com/feed.xml" htmlUrl="https://remotesynthesis.com/" category="all,tech"/>
@@ -160,7 +160,7 @@
     <outline type="rss" text="Paolo’s Weblog" xmlUrl="https://val.demar.in/feed/" htmlUrl="https://val.demar.in/" category="all,blogroll,bloggers"/>
     <outline type="rss" text="KCPW" xmlUrl="https://kcpw.org/feed" htmlUrl="https://kcpw.org/?post_type=post&amp;p=125715" category="all,blogroll"/>
     <outline type="rss" text="Whatever" xmlUrl="http://whatever.scalzi.com/feed/" htmlUrl="https://whatever.scalzi.com/" category="all,blogroll,bloggers"/>
-    <outline type="rss" text="The GitHub Blog" xmlUrl="https://github.blog/feed/" htmlUrl="https://github.blog/" category="all,blogroll"/>
+    <outline type="rss" text="The GitHub Blog" xmlUrl="https://github.blog/feed/" htmlUrl="https://blog.github.com/" category="all,blogroll"/>
     <outline type="rss" text="ongoing by Tim Bray" xmlUrl="https://www.tbray.org/ongoing/ongoing.atom" htmlUrl="https://www.tbray.org/ongoing/" category="all,blogroll"/>
     <outline type="rss" text="Waxy.org" xmlUrl="http://waxy.org/feed/" htmlUrl="https://waxy.org/" category="all,blogroll,tech,bloggers"/>
     <outline type="rss" text="The Brian Lehrer Show" xmlUrl="http://feeds.wnyc.org/wnyc_bl" htmlUrl="https://wnyc.org/browse/shows/brian-lehrer-show" category="all,blogroll,podcasts"/>
