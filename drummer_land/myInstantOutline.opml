@@ -7,11 +7,19 @@
     <urlPublic>https://drummer.land/papascott@gmail.com/myInstantOutline.opml</urlPublic>
     <ownerId>papascott@gmail.com</ownerId>
     <urlUpdateSocket>wss://drummer.land/</urlUpdateSocket>
-    <dateModified>Fri, 27 Nov 2026 14:46:42 GMT</dateModified>
-    <expansionState>1,2,3,6,8,11,12,15,16,19,20,21,25,28</expansionState>
-    <lastCursor>0</lastCursor>
+    <dateModified>Thu, 03 Dec 2026 09:15:22 GMT</dateModified>
+    <expansionState>1,2,3</expansionState>
+    <lastCursor>4</lastCursor>
   </head>
   <body>
+    <outline text="December 2026" created="Thu, 03 Dec 2026 09:14:10 GMT" name="december2026" type="calendarMonth">
+      <outline text="December 3" created="Thu, 03 Dec 2026 09:14:11 GMT" type="calendarDay" name="03">
+        <outline text="Tried out the latest EF on my macbook " created="Thu, 03 Dec 2026 09:14:12 GMT" type="outline">
+          <outline text="Everything went smoothly" created="Thu, 03 Dec 2026 09:14:37 GMT"/>
+          <outline text="On a fresh install it used my mac login as the default name, I like that" created="Thu, 03 Dec 2026 09:14:54 GMT"/>
+        </outline>
+      </outline>
+    </outline>
     <outline text="November 2026" created="Sun, 01 Nov 2026 16:09:44 GMT" name="november2026" type="calendarMonth">
       <outline text="November 25" created="Wed, 25 Nov 2026 15:46:04 GMT" type="calendarDay" name="25">
         <outline text="My first impression of Praline is that it looks very good" created="Wed, 25 Nov 2026 15:46:05 GMT" type="outline">
