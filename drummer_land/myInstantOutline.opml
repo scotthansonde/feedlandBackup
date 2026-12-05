@@ -7,12 +7,15 @@
     <urlPublic>https://drummer.land/papascott@gmail.com/myInstantOutline.opml</urlPublic>
     <ownerId>papascott@gmail.com</ownerId>
     <urlUpdateSocket>wss://drummer.land/</urlUpdateSocket>
-    <dateModified>Thu, 03 Dec 2026 09:15:22 GMT</dateModified>
-    <expansionState>1,2,3</expansionState>
-    <lastCursor>4</lastCursor>
+    <dateModified>Sat, 05 Dec 2026 07:58:35 GMT</dateModified>
+    <expansionState>1,2,4,5</expansionState>
+    <lastCursor>2</lastCursor>
   </head>
   <body>
     <outline text="December 2026" created="Thu, 03 Dec 2026 09:14:10 GMT" name="december2026" type="calendarMonth">
+      <outline text="December 5" created="Sat, 05 Dec 2026 07:57:18 GMT" type="calendarDay" name="05">
+        <outline text="Got the notes about the new approach to news products 👍" created="Sat, 05 Dec 2026 07:57:19 GMT" type="outline"/>
+      </outline>
       <outline text="December 3" created="Thu, 03 Dec 2026 09:14:11 GMT" type="calendarDay" name="03">
         <outline text="Tried out the latest EF on my macbook " created="Thu, 03 Dec 2026 09:14:12 GMT" type="outline">
           <outline text="Everything went smoothly" created="Thu, 03 Dec 2026 09:14:37 GMT"/>
