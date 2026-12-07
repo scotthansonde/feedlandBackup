@@ -7,9 +7,9 @@
     <urlPublic>https://drummer.land/papascott@gmail.com/myInstantOutline.opml</urlPublic>
     <ownerId>papascott@gmail.com</ownerId>
     <urlUpdateSocket>wss://drummer.land/</urlUpdateSocket>
-    <dateModified>Mon, 07 Dec 2026 07:30:30 GMT</dateModified>
-    <expansionState>1,2,3,5,6,15,17,18</expansionState>
-    <lastCursor>13</lastCursor>
+    <dateModified>Mon, 07 Dec 2026 15:37:41 GMT</dateModified>
+    <expansionState>1,2,3,6,8,10,11</expansionState>
+    <lastCursor>18</lastCursor>
   </head>
   <body>
     <outline text="December 2026" created="Thu, 03 Dec 2026 09:14:10 GMT" name="december2026" type="calendarMonth">
@@ -34,6 +34,9 @@
               <outline text="&quot;script&quot;: &quot;&quot;" created="Mon, 07 Dec 2026 07:30:17 GMT"/>
               <outline text="}" created="Mon, 07 Dec 2026 07:29:51 GMT"/>
             </outline>
+          </outline>
+          <outline text="In short, the news product worked, I wrote it up as an issue in feedland2, as claude requested" created="Mon, 07 Dec 2026 15:36:52 GMT">
+            <outline text="https://github.com/scripting/feedland2/issues/8" created="Mon, 07 Dec 2026 15:37:21 GMT" type="link" url="https://github.com/scripting/feedland2/issues/8"/>
           </outline>
         </outline>
       </outline>
