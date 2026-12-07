@@ -7,12 +7,36 @@
     <urlPublic>https://drummer.land/papascott@gmail.com/myInstantOutline.opml</urlPublic>
     <ownerId>papascott@gmail.com</ownerId>
     <urlUpdateSocket>wss://drummer.land/</urlUpdateSocket>
-    <dateModified>Sat, 05 Dec 2026 07:58:35 GMT</dateModified>
-    <expansionState>1,2,4,5</expansionState>
-    <lastCursor>2</lastCursor>
+    <dateModified>Mon, 07 Dec 2026 07:30:30 GMT</dateModified>
+    <expansionState>1,2,3,5,6,15,17,18</expansionState>
+    <lastCursor>13</lastCursor>
   </head>
   <body>
     <outline text="December 2026" created="Thu, 03 Dec 2026 09:14:10 GMT" name="december2026" type="calendarMonth">
+      <outline text="December 7" created="Mon, 07 Dec 2026 07:22:15 GMT" type="calendarDay" name="07">
+        <outline text="Trying out demo.feedland.org, as claude requested" created="Mon, 07 Dec 2026 07:22:16 GMT" type="outline">
+          <outline text="Signed up, got the starter feeds, used those categories" created="Mon, 07 Dec 2026 07:22:36 GMT"/>
+          <outline text="Wrote a json file for a news product" created="Mon, 07 Dec 2026 07:29:33 GMT">
+            <outline text="{" created="Mon, 07 Dec 2026 07:29:45 GMT">
+              <outline text="&quot;title&quot;: &quot;Da Times&quot;,"/>
+              <outline text="&quot;description&quot;: &quot;All the news that's fit to feed&quot;,"/>
+              <outline text="&quot;image&quot;: &quot;https://fav.farm/%F0%9F%9A%9C&quot;,"/>
+              <outline text="&quot;tabs&quot;: [" created="Mon, 07 Dec 2026 07:29:57 GMT">
+                <outline text="{" created="Mon, 07 Dec 2026 07:30:05 GMT">
+                  <outline text="&quot;title&quot;: &quot;nyt&quot;,"/>
+                  <outline text="&quot;type&quot;: &quot;category&quot;,"/>
+                  <outline text="&quot;catname&quot;: &quot;nyt&quot;"/>
+                </outline>
+                <outline text="}" created="Mon, 07 Dec 2026 07:30:01 GMT"/>
+              </outline>
+              <outline text="]," created="Mon, 07 Dec 2026 07:30:14 GMT"/>
+              <outline text="&quot;style&quot;: &quot;&quot;," created="Mon, 07 Dec 2026 07:30:20 GMT"/>
+              <outline text="&quot;script&quot;: &quot;&quot;" created="Mon, 07 Dec 2026 07:30:17 GMT"/>
+              <outline text="}" created="Mon, 07 Dec 2026 07:29:51 GMT"/>
+            </outline>
+          </outline>
+        </outline>
+      </outline>
       <outline text="December 5" created="Sat, 05 Dec 2026 07:57:18 GMT" type="calendarDay" name="05">
         <outline text="Got the notes about the new approach to news products 👍" created="Sat, 05 Dec 2026 07:57:19 GMT" type="outline"/>
       </outline>
