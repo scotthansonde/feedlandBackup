@@ -7,12 +7,17 @@
     <urlPublic>https://drummer.land/papascott@gmail.com/myInstantOutline.opml</urlPublic>
     <ownerId>papascott@gmail.com</ownerId>
     <urlUpdateSocket>wss://drummer.land/</urlUpdateSocket>
-    <dateModified>Mon, 07 Dec 2026 15:37:41 GMT</dateModified>
-    <expansionState>1,2,3,6,8,10,11</expansionState>
-    <lastCursor>18</lastCursor>
+    <dateModified>Tue, 08 Dec 2026 16:54:47 GMT</dateModified>
+    <expansionState>1,2,3,5,6,9</expansionState>
+    <lastCursor>10</lastCursor>
   </head>
   <body>
     <outline text="December 2026" created="Thu, 03 Dec 2026 09:14:10 GMT" name="december2026" type="calendarMonth">
+      <outline text="December 8" created="Tue, 08 Dec 2026 16:52:11 GMT" type="calendarDay" name="08">
+        <outline text="I've updated my own instance of FeedLand to use the feedland2 npm package" created="Tue, 08 Dec 2026 16:52:12 GMT" type="outline">
+          <outline text="Working with no problems with SQLite activated" created="Tue, 08 Dec 2026 16:53:53 GMT"/>
+        </outline>
+      </outline>
       <outline text="December 7" created="Mon, 07 Dec 2026 07:22:15 GMT" type="calendarDay" name="07">
         <outline text="Trying out demo.feedland.org, as claude requested" created="Mon, 07 Dec 2026 07:22:16 GMT" type="outline">
           <outline text="Signed up, got the starter feeds, used those categories" created="Mon, 07 Dec 2026 07:22:36 GMT"/>
